@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/src/Exercicios/CrudJavaPuroSimplificado" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/Arrays" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/CalcularAreaPOO" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/Composicao" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/ExercicioPoo1/Funcionarios" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/ExercicioPoo2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/ExercicioPoo5" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/ExercicioPoo6" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/ExercicioPoo8" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/Interfaces" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/MembrosEstaticos/exercicio" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/POOudemy/Polimorfismo/Exercicio" vcs="Git" />
+  </component>
+</project>
